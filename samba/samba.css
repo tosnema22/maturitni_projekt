@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    padding: 40px;
+    margin: 0;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+/* TABLE jako layout */
+table {
+    border-collapse: separate;
+    border-spacing: 30px 0;
+}
+
+td {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 6px;
+    vertical-align: top;
+    width: 420px;
+    box-sizing: border-box;
+}
+
+/* Nadpisy */
+h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Form prvky */
+select,
+input {
+    display: block;
+    width: 100%;
+    margin-top: 5px;
+    padding: 6px 10px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 15px;
+    padding: 6px 12px;
+    background: #2c3e50;
+    border: none;
+    color: white;
+    border-radius: 4px;
+}
+
+form br {
+    display: none;
+}
+
+/* Výpis */
+pre {
+    background: #f0f0f0;
+    padding: 15px;
+    margin-top: 30px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+}
+
+/* Zpět */
+a {
+    text-decoration: none;
+    color: #2c3e50;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+button[name="smazat"] {
+    background: #d32f2f;
+}

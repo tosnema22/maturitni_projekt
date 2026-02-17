@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    padding: 40px;
+    margin: 0;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.uzivatel {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.uzivatel span {
+    font-weight: bold;
+}
+.uzivatel form button {
+    padding: 6px 12px 6px 12px;
+    background: #d32f2f;
+    border: none;
+    color: white;
+    border-radius: 4px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+li {
+    margin-bottom: 10px;
+}
+a {
+    text-decoration: none;
+    color: #2c3e50;
+}
+a:hover {
+    text-decoration: underline;
+}
